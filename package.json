@@ -1,0 +1,24 @@
+{
+  "name": "reset-deps",
+  "version": "1.0.0",
+  "description": "CLI tool to reset all package.json dependencies' minor and patch versions to 0",
+  "main": "index.js",
+  "type": "module",
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "bin": {
+    "reset-deps": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.js",
+    "test:coverage": "node --test --experimental-test-coverage test/index.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/inodna/reset-deps.git"
+  },
+  "author": "inodna (https://github.com/inodna)",
+  "license": "MIT"
+}
